@@ -11,7 +11,7 @@ Vulnerability scanners routinely flood lean SME IT teams with hundreds of CVEs, 
 ## Quickstart (Run Locally in 60 Seconds)
 
 ```bash
-git clone https://github.com/xx636xx/vuln-risk-prioritizer.git
+git clone https://github.com/alexmontejodeluna/vuln-risk-prioritizer.git
 cd vuln-risk-prioritizer
 
 python -m venv .venv
